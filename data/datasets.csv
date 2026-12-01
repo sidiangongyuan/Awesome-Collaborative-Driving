@@ -1,0 +1,100 @@
+name,year,kind,level,data,link,sensors,tasks,access,venue,paper
+TruPercept,2019,Dataset,Perception,Sim.,V2V,CL,Det.,Public,IV,https://arxiv.org/abs/1909.07867
+CODD,2021,Dataset,Perception,Sim.,V2V,L,"Det., Track",Public,RA-L,https://arxiv.org/abs/2112.09922
+COMAP,2021,Dataset,Perception,Sim.,V2V,CL,"Det., Seg./occ.",Public,ISPRS Archives,https://doi.org/10.5194/isprs-archives-XLIII-B2-2021-255-2021
+OPV2V,2021,Dataset,Perception,Sim.,V2V,CL,"Det., Track, Seg./occ.",Public,ICRA,https://arxiv.org/abs/2109.07644
+V2X-Sim 1.0,2021,Dataset,Perception,Sim.,V2V,L,Det.,Public,NeurIPS,https://arxiv.org/abs/2111.00643
+CARLA-3D,2022,Dataset,Perception,Sim.,V2I,L,Det.,Not released,T-ITS,https://arxiv.org/abs/2205.11849
+CoPerception-UAVs,2022,Dataset,Perception,Sim.,UAV,C,"Det., Seg./occ.",Public,NeurIPS,https://arxiv.org/abs/2209.12836
+DAIR-V2X,2022,Dataset,Perception,Real,V2I,CL,Det.,Public,CVPR,https://doi.org/10.1109/CVPR52688.2022.02067
+DOLPHINS,2022,Dataset,Perception,Sim.,V2X,CL,Det.,On request,ACCV,https://arxiv.org/abs/2207.07609
+V2X-Sim 2.0,2022,Dataset,Perception,Sim.,V2X,CLO,"Det., Track, Seg./occ.",Public,RA-L,https://arxiv.org/abs/2202.08449
+V2XSet,2022,Dataset,Perception,Sim.,V2X,CL,Det.,Public,ECCV,https://doi.org/10.1007/978-3-031-19842-7_7
+CoPerception-UAVs+,2023,Dataset,Perception,Sim.,UAV,CO,Det.,Not released,CVPR,https://arxiv.org/abs/2303.13560
+IRV2V,2023,Dataset,Perception,Sim.,V2V,CL,Det.,Public,NeurIPS,https://arxiv.org/abs/2309.16940
+OPV2V+,2023,Dataset,Perception,Sim.,V2V,CO,Det.,Not released,CVPR,https://arxiv.org/abs/2303.13560
+V2V4Real,2023,Dataset,Perception,Real,V2V,CL,"Det., Track",Public,CVPR,https://arxiv.org/abs/2303.07601
+V2X-Seq (SPD),2023,Dataset,Perception,Real,V2I,CL,"Det., Track",Public,CVPR,https://arxiv.org/abs/2305.05938
+Adver-City,2024,Dataset,Perception,Sim.,V2X,CLO,"Det., Track, Seg./occ.",Public,ITSC,https://arxiv.org/abs/2410.06380
+CooTest,2024,Benchmark,Perception,Real,V2V,L,Det.,Public,ISSTA,https://arxiv.org/abs/2408.16470
+DAIR-V2XReid,2024,Dataset,Perception,Real,V2I,C,Track,Public,T-ITS,https://doi.org/10.1109/TITS.2024.3367723
+DSRC corruptions,2024,Benchmark,Perception,Sim.,V2V,L,Det.,Public,AAAI,https://arxiv.org/abs/2412.10739
+HoloVIC,2024,Dataset,Perception,Real,V2I,CL,"Det., Track",Not released,CVPR,https://arxiv.org/abs/2403.02640
+InScope,2024,Dataset,Perception,Real,I2I,L,"Det., Track",On request,Inf. Fusion,https://arxiv.org/abs/2407.21581
+Multi-V2X,2024,Dataset,Perception,Sim.,V2X,CLO,"Det., Track",Public,arXiv,https://arxiv.org/abs/2409.04980
+OPV2V-H,2024,Dataset,Perception,Sim.,V2V,CLO,Det.,Public,ICLR,https://arxiv.org/abs/2401.13964
+OPV2V-N,2024,Dataset,Perception,Sim.,V2V,C,"Det., Seg./occ.",Not released,NeurIPS,https://arxiv.org/abs/2405.16868
+"OPV2V-w, V2XSet-w",2024,Benchmark,Perception,Sim.,V2V,L,Det.,Public,ICRA,https://arxiv.org/abs/2403.11371
+OTVIC,2024,Dataset,Perception,Real,V2I,CL,Det.,Public,IROS,https://doi.org/10.1109/IROS58592.2024.10802656
+RCooper,2024,Dataset,Perception,Real,I2I,CL,"Det., Track",On request,CVPR,https://arxiv.org/abs/2403.10145
+Semantic-OPV2V,2024,Dataset,Perception,Sim.,V2V,CL,Seg./occ.,Public,CVPR,https://arxiv.org/abs/2402.07635
+TUMTraf V2X,2024,Dataset,Perception,Real,V2I,CL,"Det., Track",Public,CVPR,https://arxiv.org/abs/2403.01316
+UAV3D,2024,Benchmark,Perception,Sim.,UAV,C,"Det., Track, Seg./occ.",Public,NeurIPS,https://arxiv.org/abs/2410.11125
+V2U-COO,2024,Dataset,Perception,Sim.,UAV,C,Det.,Not released,TGRS,https://arxiv.org/abs/2406.04647
+V2VSSC,2024,Dataset,Perception,Sim.,V2V,CL,Seg./occ.,Not released,arXiv,https://arxiv.org/abs/2402.04671
+V2X-DSI,2024,Benchmark,Perception,Sim.,V2I,L,Det.,Not released,IV,https://doi.org/10.1109/IV55156.2024.10588684
+V2X-R,2024,Dataset,Perception,Sim.,V2X,CLRO,Det.,Public,CVPR,https://arxiv.org/abs/2411.08402
+V2X-Radar,2024,Dataset,Perception,Real,V2I,CLR,Det.,Public,NeurIPS,https://arxiv.org/abs/2411.10962
+V2X-Real,2024,Dataset,Perception,Real,V2X+I2I,CL,Det.,Public,ECCV,https://arxiv.org/abs/2403.16034
+WHALES,2024,Dataset,Perception,Sim.,V2X,CL,Det.,Public,IROS,https://arxiv.org/abs/2411.13340
+Adver-City-R,2025,Dataset,Perception,Sim.,V2V,CLR,Det.,Public,ICCVW,https://arxiv.org/abs/2508.13007
+AGC-Drive,2025,Dataset,Perception,Real,V2V,CL,Det.,Public,NeurIPS,https://arxiv.org/abs/2506.16371
+AirCopBench,2025,Benchmark,Perception,Real + sim.,UAV,CL,QA,Public,AAAI,https://arxiv.org/abs/2511.11025
+AirV2X-Perception,2025,Dataset,Perception,Sim.,V2X+UAV,CL,"Det., Track, Seg./occ.",Public,arXiv,https://arxiv.org/abs/2506.19283
+Co3SOP,2025,Dataset,Perception,Sim.,V2V,CL,Seg./occ.,Public,ICRA,https://arxiv.org/abs/2506.17004
+CoInfra,2025,Dataset,Perception,Real,I2I,CL,Det.,Public,arXiv,https://arxiv.org/abs/2507.02245
+CoRTSG,2025,Benchmark,Perception,Sim.,V2X,CLO,Det.,Public,Accid. Anal. Prev.,https://doi.org/10.1016/j.aap.2025.108163
+CoVeRaP,2025,Dataset,Perception,Real,V2V,CRO,Det.,Public,ICCCN,https://arxiv.org/abs/2508.16030
+Griffin,2025,Dataset,Perception,Sim.,UAV,CL,"Det., Track, Seg./occ.",Public,AAAI,https://arxiv.org/abs/2503.06983
+MACP (UAV),2025,Dataset,Perception,Sim.,UAV,C,Det.,Not released,IGARSS,https://doi.org/10.1109/IGARSS55030.2025.11242629
+Mixed Signals,2025,Dataset,Perception,Real,V2X,L,"Det., Track",On request,ICCV,https://arxiv.org/abs/2502.14156
+OPV2V-R,2025,Dataset,Perception,Sim.,V2V,CLR,Det.,Public,ICCVW,https://arxiv.org/abs/2508.13007
+"OPV2V-W, V2V4Real-W",2025,Benchmark,Perception,Sim.,V2V,L,,Not released,IROS,https://doi.org/10.1109/IROS60139.2025.11247380
+RCP-Bench,2025,Benchmark,Perception,Sim.,V2V,C,"Det., Seg./occ.",Public,CVPR,https://doi.org/10.1109/CVPR52734.2025.01112
+TruckV2X,2025,Dataset,Perception,Sim.,V2X,CL,"Det., Track",Public,RA-L,https://arxiv.org/abs/2507.09505
+UniOcc,2025,Benchmark,Perception,Sim.,V2V,C,Seg./occ.,Public,ICCV,https://arxiv.org/abs/2503.24381
+UrbanIng-V2X,2025,Dataset,Perception,Real,V2X,CL,"Det., Track",Public,NeurIPS,https://arxiv.org/abs/2510.23478
+V2I-HD,2025,Benchmark,Perception,Real,V2I,C,Map,Public,IV,https://arxiv.org/abs/2503.23963
+V2VDet,2025,Dataset,Perception,Sim.,V2V,CLRO,Det.,Public,AAAI,https://arxiv.org/abs/2511.14247
+V2X-ReaLO,2025,Benchmark,Perception,Real,V2X+I2I,L,Det.,Not released,arXiv,https://arxiv.org/abs/2503.10034
+ConVeX,2026,Dataset,Perception,Sim.,V2X,CLO,"Det., Track",Public,IEEE Data Descr.,https://doi.org/10.1109/IEEEDATA.2026.3706437
+InfraOcc,2026,Benchmark,Perception,Real,I2I,CL,Seg./occ.,Not released,arXiv,https://arxiv.org/abs/2608.30657
+Inter-3D VQA,2026,Benchmark,Perception,Real,I2I,CL,QA,On request,arXiv,https://arxiv.org/abs/2608.28762
+MDMOT,2026,Benchmark,Perception,Real,UAV,C,Track,Not released,ECCV,https://doi.org/10.1007/978-3-032-37335-9_33
+OPV2V-Air,2026,Dataset,Perception,Sim.,V2V+UAV,CLO,Det.,Not released,arXiv,https://arxiv.org/abs/2603.13919v1
+RESOLVE,2026,Dataset,Perception,Real,I2I,CL,"Det., Track",On request,ECCV,https://arxiv.org/abs/2606.31895
+SimBEV2X,2026,Dataset,Perception,Sim.,V2X,CLRO,"Det., Track, Seg./occ.",Public,arXiv,https://arxiv.org/abs/2607.23910
+SV2V-RSim,2026,Dataset,Perception,Sim.,V2V,CL,"Det., Seg./occ.",Not released,arXiv,https://arxiv.org/abs/2609.32863
+V2U4Real,2026,Dataset,Perception,Real,UAV,CL,"Det., Track",Public,CVPR,https://arxiv.org/abs/2603.25275
+VVSim,2026,Dataset,Perception,Sim.,V2V+UAV,CL,"Det., Track",Public,ECCV,https://doi.org/10.1007/978-3-032-37356-4_32
+DeepAccident,2023,Dataset,Perception and prediction,Sim.,V2X,CL,"Det., Track, Seg./occ., Pred.",Public,AAAI,https://arxiv.org/abs/2304.01168
+V2X-Seq (TFD),2023,Dataset,Perception and prediction,Real,V2I,CL,Pred.,Public,CVPR,https://arxiv.org/abs/2305.05938
+V2X-Traj,2023,Dataset,Perception and prediction,Real,V2X,CL,Pred.,Public,NeurIPS,https://arxiv.org/abs/2311.00371
+V2XPnP-Seq,2024,Dataset,Perception and prediction,Real,V2X+I2I,CL,"Det., Track, Pred.",Public,ICCV,https://arxiv.org/abs/2412.01812
+CAMNet,2025,Dataset,Perception and prediction,Real,V2I,O,Pred.,Not released,CCNC,https://arxiv.org/abs/2510.12703
+CooperScene,2026,Dataset,Perception and prediction,Real,V2X,CL,"Det., Track, Pred.",Public,ECCV,https://arxiv.org/abs/2606.31219
+M3CAD,2025,Dataset,Open-loop planning and question answering,Sim.,V2V,CLO,"Det., Track, Seg./occ., Map, Pred., Open-loop plan",Public,ICRA,https://arxiv.org/abs/2505.06746
+V2V-GoT-QA,2025,Benchmark,Open-loop planning and question answering,Real,V2V,L,"Det., Pred., Open-loop plan, QA",Public,ICRA,https://arxiv.org/abs/2509.18053
+V2V-QA,2025,Benchmark,Open-loop planning and question answering,Real,V2V,L,"Det., Open-loop plan, QA",Public,ICRA,https://arxiv.org/abs/2502.09980
+CoVLM-Bench,2026,Benchmark,Open-loop planning and question answering,Real,V2I,C,"Pred., Open-loop plan, QA",Not released,arXiv,https://arxiv.org/abs/2609.35823
+D2-V2X,2026,Benchmark,Open-loop planning and question answering,Real,V2I,CL,"Det., Open-loop plan, QA",Public,arXiv,https://arxiv.org/abs/2605.24098
+V2X-QA,2026,Benchmark,Open-loop planning and question answering,Real,V2I,C,"Pred., Open-loop plan, QA",Public,arXiv,https://arxiv.org/abs/2604.02710
+VIPS,2026,Benchmark,Open-loop planning and question answering,Real + sim.,V2I,C,"Det., Map, Open-loop plan",Public,ECCV,https://arxiv.org/abs/2609.02462
+InterDrive,2025,Benchmark,Closed-loop driving,Sim.,V2V,CL,Closed loop,Public,ICCV,https://arxiv.org/abs/2503.08683
+CMU-Drive,2026,Benchmark,Closed-loop driving,Sim.,V2V,CO,Closed loop,Not released,arXiv,https://arxiv.org/abs/2608.07621
+LANTERN,2026,Benchmark,Closed-loop driving,Sim.,other,CL,Closed loop,Public,arXiv,https://arxiv.org/abs/2609.06368
+MDrive,2026,Benchmark,Closed-loop driving,Sim.,V2X,CL,"Det., Open-loop plan, Closed loop",Public,arXiv,https://arxiv.org/abs/2605.10904
+V2XBench,2026,Benchmark,Closed-loop driving,Sim.,V2I,CLO,"Det., Open-loop plan, Closed loop",Not released,arXiv,https://arxiv.org/abs/2608.21032
+CARMA environment,2022,Co-simulator,Perception,Sim.,V2X,L,Det.,Not released,arXiv,https://arxiv.org/abs/2208.02792
+AVstack,2023,Simulator,Perception,Sim.,V2X+UAV,CLRO,"Det., Track, Seg./occ.",Public,arXiv,https://arxiv.org/abs/2312.04970
+ms-van3t-CARLA,2024,Co-simulator,Perception,Sim.,V2V,CL,"Det., Track",Public,WONS,https://doi.org/10.23919/WONS60642.2024.10449533
+CDA-SimBoost,2025,Simulator,Perception,Sim.,V2I+I2I,CLR,Det.,Public,ITSC,https://arxiv.org/abs/2507.19707
+CARLA-Air,2026,Simulator,Perception,Sim.,UAV,CLRO,Seg./occ.,Public,arXiv,https://arxiv.org/abs/2603.28032
+OpenCDA,2021,Co-simulator,Closed-loop driving,Sim.,V2X,CLO,"Det., Seg./occ., Closed loop",Public,ITSC,https://arxiv.org/abs/2107.06260
+AutoCastSim,2022,Simulator,Closed-loop driving,Sim.,V2V,CL,Closed loop,Public,CVPR,https://arxiv.org/abs/2205.02222
+CAVISE,2024,Co-simulator,Closed-loop driving,Sim.,V2V,C,"Det., Closed loop",Public,IEEE Access,https://doi.org/10.1109/ACCESS.2024.3380369
+EI-Drive,2024,Simulator,Closed-loop driving,Sim.,V2X,CLO,"Det., Closed loop",Public,IoT-J,https://arxiv.org/abs/2412.09782
+V2Xverse,2024,Simulator,Closed-loop driving,Sim.,V2X,CL,"Det., Open-loop plan, Closed loop",Public,TPAMI,https://arxiv.org/abs/2404.09496
+eCAV,2025,Simulator,Closed-loop driving,Sim.,other,CLO,Closed loop,Not released,arXiv,https://arxiv.org/abs/2506.16535
+TalkingVehiclesGym,2025,Simulator,Closed-loop driving,Sim.,V2V,L,Closed loop,Public,AAMAS,https://arxiv.org/abs/2505.18334
+CADET,2026,Co-simulator,Closed-loop driving,Sim.,V2X,C,"Det., Closed loop",Public,ICRA,https://arxiv.org/abs/2606.04072
