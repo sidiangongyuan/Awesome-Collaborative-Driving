@@ -13,7 +13,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Awesome--Collaborative--Driving-181717?logo=github)](https://github.com/sidiangongyuan/Awesome-Collaborative-Driving)
 ![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b?logo=arXiv)
-[![Papers](https://img.shields.io/badge/Papers-249-6C5CE7)](#paper-list)
+[![Papers](https://img.shields.io/badge/Papers-250-6C5CE7)](#paper-list)
 [![Datasets and simulators](https://img.shields.io/badge/Datasets%20and%20simulators-99-2E9DE0)](#datasets)
 [![GitHub stars](https://img.shields.io/github/stars/sidiangongyuan/Awesome-Collaborative-Driving?style=social)](https://github.com/sidiangongyuan/Awesome-Collaborative-Driving/stargazers)
 [![Contributions](https://img.shields.io/badge/Contributions-welcome-brightgreen)](#contributing)
@@ -37,7 +37,7 @@
 <a name="introduction"></a>
 ## 👋 Introduction
 
-This repository accompanies the survey **_Closing Information Gaps in Autonomous Driving: A Survey of Collaborative Perception, Prediction, and Planning_**. It lists the 249 works and the 99 datasets, benchmarks, and simulators that the survey reviews, in the order of its chapters.
+This repository accompanies the survey **_Closing Information Gaps in Autonomous Driving: A Survey of Collaborative Perception, Prediction, and Planning_**. It lists the 250 works and the 99 datasets, benchmarks, and simulators that the survey reviews, in the order of its chapters.
 
 An autonomous vehicle must often decide before its own sensors can supply what the decision needs: a motorcycle hidden behind a bus, a pedestrian seen as a few points, the motion that led to the present, or the plan of another driver. Other vehicles and roadside units may hold this information. The survey reviews collaborative perception, prediction, and planning in terms of **information gaps**: task-relevant information that the ego vehicle cannot recover from its own sensing and history by the time a decision must be made. A shared message has cooperation value when it closes such a gap before the decision and thereby improves the output.
 
@@ -47,7 +47,7 @@ The survey follows shared information along one chain, in which every message ca
 |---|---|---:|
 | [§3 Interface](#interface) | What is shared? | 41 |
 | [§4 Delivery](#delivery) | How is it selected and sent? | 36 |
-| [§5 Fusion](#fusion) | Can the receiver use it? | 73 |
+| [§5 Fusion](#fusion) | Can the receiver use it? | 74 |
 | [§6 Decision](#decision) | Does the decision change? | 50 |
 | [§7 Generalization](#generalization) | Does what is learned hold in deployment? | 43 |
 | [§8 Evidence](#evidence) | How deep does the test go? | 6 |
@@ -233,6 +233,7 @@ Each entry gives the venue and year, the method name and title, the gap tags (`C
 
 #### 5.1 Fusion and conflict resolution
 
+- **`arXiv 2026`** **Yang et al.** — Boxes or Features? Heterogeneous Collaborative Perception with a Partner That Trains Only on Its Own Data. `C` `F` [[paper](https://arxiv.org/abs/2612.01965)]
 - **`ICRA 2026`** **CoBEVMoE**: Heterogeneity-Aware Feature Fusion with Dynamic Mixture-Of-Experts for Collaborative Perception. `C` [[paper](https://arxiv.org/abs/2509.17107)]
 - **`arXiv 2026`** **CoGaussian**: Open-Vocabulary Gaussian-based Collaborative 3D Scene Understanding. `C` [[paper](https://arxiv.org/abs/2610.28530)]
 - **`TCCN 2026`** **CollaMamba** — An Efficient Cross-Agent Spatial–Temporal Collaboration Framework for Environmental Perception in IoV. [[paper](https://arxiv.org/abs/2409.07714)]
